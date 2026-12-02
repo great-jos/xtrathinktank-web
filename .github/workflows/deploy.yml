@@ -25,6 +25,17 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq php-cli >/dev/null
           php -l api/submit.php
 
+      - name: Normalise remote folder (always ends with "/")
+        id: dir
+        env:
+          RAW_DIR: ${{ secrets.FTP_SERVER_DIR }}
+        run: |
+          d="${RAW_DIR//[$'\r\n ']/}"   # drop stray spaces/newlines
+          d="${d%/}"                      # drop any trailing slash(es)...
+          while [ "${d%/}" != "$d" ]; do d="${d%/}"; done
+          if [ -z "$d" ]; then d="."; fi  # empty secret -> FTP user's home folder
+          echo "dir=$d/" >> "$GITHUB_OUTPUT"
+
       - name: Upload via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
@@ -34,8 +45,8 @@ jobs:
           # Use "ftps" if your host supports it (most cPanel hosts do); falls back to plain "ftp" if unset.
           protocol: ${{ secrets.FTP_PROTOCOL || 'ftps' }}
           port: ${{ secrets.FTP_PORT || 21 }}
-          # Remote folder, must end with "/" e.g. "public_html/" (default "./" = the FTP user's home).
-          server-dir: ${{ secrets.FTP_SERVER_DIR || './' }}
+          # Remote folder from FTP_SERVER_DIR, normalised above to end with "/" (empty = FTP user's home).
+          server-dir: ${{ steps.dir.outputs.dir }}
           # Only changed files are uploaded; files deleted from the repo are deleted on the server.
           # api/config.php lives only on the server (it is git-ignored), so it is never touched.
           exclude: |
