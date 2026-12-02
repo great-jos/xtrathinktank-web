@@ -1,0 +1,5 @@
+# Never serve config or stored data over HTTP
+<FilesMatch "^config(\.sample)?\.php$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
