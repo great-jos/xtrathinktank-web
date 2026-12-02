@@ -4,6 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>XtraThinkTank Solutions Limited — Business Solutions &amp; Support</title>
+<!-- seo -->
+<meta name="description" content="Practical business solutions across audit, tax, advisory and people, helping Nigerian businesses grow sustainably.">
+<link rel="canonical" href="https://xtrathinktank.com/">
+<meta name="theme-color" content="#9B2D30">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="assets/img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="XtraThinkTank Solutions Limited">
+<meta property="og:locale" content="en_NG">
+<meta property="og:title" content="XtraThinkTank Solutions Limited — Business Solutions &amp; Support">
+<meta property="og:description" content="Practical business solutions across audit, tax, advisory and people, helping Nigerian businesses grow sustainably.">
+<meta property="og:url" content="https://xtrathinktank.com/">
+<meta property="og:image" content="https://xtrathinktank.com/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="XtraThinkTank Solutions Limited — Business Solutions &amp; Support">
+<meta name="twitter:description" content="Practical business solutions across audit, tax, advisory and people, helping Nigerian businesses grow sustainably.">
+<meta name="twitter:image" content="https://xtrathinktank.com/assets/img/og-image.jpg">
+<!-- /seo -->
 <link rel="stylesheet" href="assets/css/styles.css">
 <script src="assets/js/image-slot.js" defer></script>
 <script src="assets/js/style-hooks.js" defer></script>
@@ -58,7 +77,7 @@
     <a href="index.html" style="color:var(--color-accent-700);text-decoration:underline;text-underline-offset:6px">Home</a>
     <a href="about.html">About</a>
     <a href="services.html">Services</a>
-    <a href="insights.html">Insights</a>
+    <a href="bss.html">BSS</a><a href="insights.html">Insights</a>
     <a href="leadership.html">Leadership</a>
     <a href="contact.html">Contact</a>
   </div>
@@ -69,7 +88,7 @@
   <a href="index.html" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">Home</a>
   <a href="about.html" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">About</a>
   <a href="services.html" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">Services</a>
-  <a href="insights.html" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">Insights</a>
+  <a href="bss.html" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">BSS</a><a href="insights.html" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">Insights</a>
   <a href="leadership.html" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">Leadership</a>
   <a href="contact.html" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">Contact</a>
   <div style="padding:20px clamp(24px,5vw,72px) 24px;border-top:2px solid var(--color-divider)">
@@ -338,12 +357,13 @@
       </div>
     </div>
     <form data-xtt-form data-r="form" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-content:start">
-      <div class="field"><label for="xtt-name">Name</label><input class="input" id="xtt-name" name="name" type="text" style="min-height:44px"></div>
+      <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="field"><label for="xtt-name">Name</label><input class="input" id="xtt-name" name="name" type="text" required maxlength="120" style="min-height:44px"></div>
       <div class="field"><label for="xtt-company">Company</label><input class="input" id="xtt-company" name="company" type="text" style="min-height:44px"></div>
-      <div class="field"><label for="xtt-email">Email</label><input class="input" id="xtt-email" name="email" type="email" style="min-height:44px"></div>
+      <div class="field"><label for="xtt-email">Email</label><input class="input" id="xtt-email" name="email" type="email" required maxlength="200" style="min-height:44px"></div>
       <div class="field"><label for="xtt-phone">Phone</label><input class="input" id="xtt-phone" name="phone" type="tel" style="min-height:44px"></div>
       <div class="field" style="grid-column:1/-1"><label for="xtt-topic">What can we help you with?</label><select class="input" id="xtt-topic" name="topic" style="min-height:44px"><option>Audit &amp; Assurance</option><option>Taxation &amp; Compliance</option><option>Business Advisory &amp; Consulting</option><option>People &amp; Human Capital</option><option>Something else</option></select></div>
-      <div class="field" style="grid-column:1/-1"><label for="xtt-msg">Tell us about your business</label><textarea class="input" id="xtt-msg" name="message" rows="5" style="min-height:120px"></textarea></div>
+      <div class="field" style="grid-column:1/-1"><label for="xtt-msg">Tell us about your business</label><textarea class="input" id="xtt-msg" name="message" rows="5" required maxlength="4000" style="min-height:120px"></textarea></div>
       <div style="grid-column:1/-1"><button type="submit" class="btn btn-primary" style="padding:14px 22px;font-size:15px">Start the Conversation →</button></div>
       <p data-xtt-formnote style="grid-column:1/-1;margin:0;font-size:13px;color:var(--color-accent-700);display:none" role="status">Thanks — we'll be in touch. Call or WhatsApp +234 814 580 3637 in the meantime.</p>
     </form>
@@ -365,7 +385,7 @@
           <a href="services.html" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Services</a>
           <a href="about.html" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">About</a>
           <a href="leadership.html" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Leadership</a>
-          <a href="insights.html" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Insights</a>
+          <a href="bss.html" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">BSS</a><a href="insights.html" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Insights</a>
           <a href="contact.html" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Contact</a>
         </div>
       </div>
@@ -533,7 +553,21 @@ document.addEventListener('DOMContentLoaded', function () {
   if (form) form.addEventListener('submit', function (e) {
     e.preventDefault();
     var note = form.querySelector('[data-xtt-formnote]');
-    if (note) note.style.display = 'block';
+    var btn = form.querySelector('button[type="submit"]');
+    var okText = note.getAttribute('data-ok') || note.textContent;
+    note.setAttribute('data-ok', okText);
+    var show = function (msg, bad) { note.textContent = msg; note.style.color = bad ? '#b3261e' : ''; note.style.display = 'block'; };
+    var data = { type: 'contact' };
+    new FormData(form).forEach(function (v, k) { data[k] = v; });
+    btn.disabled = true;
+    fetch('api/submit.php', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok && j.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok) { form.reset(); show(okText, false); }
+        else { show((res.j && res.j.error ? res.j.error + ' ' : '') + 'Please try again, or call / WhatsApp +234 814 580 3637.', true); }
+      })
+      .catch(function () { show('Something went wrong. Please try again, or call / WhatsApp +234 814 580 3637.', true); })
+      .then(function () { btn.disabled = false; });
   });
 });
 </script>

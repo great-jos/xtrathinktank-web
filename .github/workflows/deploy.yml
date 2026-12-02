@@ -1,0 +1,46 @@
+name: Deploy to shared hosting (FTP)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Never run two deploys at once.
+concurrency:
+  group: ftp-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: PHP syntax check
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq php-cli >/dev/null
+          php -l api/submit.php
+
+      - name: Upload via FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          # Use "ftps" if your host supports it (most cPanel hosts do); falls back to plain "ftp" if unset.
+          protocol: ${{ secrets.FTP_PROTOCOL || 'ftps' }}
+          port: ${{ secrets.FTP_PORT || 21 }}
+          # Remote folder, must end with "/" e.g. "public_html/" (default "./" = the FTP user's home).
+          server-dir: ${{ secrets.FTP_SERVER_DIR || './' }}
+          # Only changed files are uploaded; files deleted from the repo are deleted on the server.
+          # api/config.php lives only on the server (it is git-ignored), so it is never touched.
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            api/config.sample.php
+            README*
