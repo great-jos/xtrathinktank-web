@@ -106,12 +106,12 @@ function smtp_send(string $to, string $subject, string $body, ?string $replyTo):
 {
     $host = cfg('SMTP_HOST', 'smtp.gmail.com');
     $port = (int)cfg('SMTP_PORT', '587');
-    $mode = cfg('SMTP_ENCRYPTION', 'starttls'); // starttls | none (none is for local testing only)
+    $mode = cfg('SMTP_ENCRYPTION', 'starttls'); // starttls (587) | ssl (465) | none (local testing only)
     $user = cfg('SMTP_USER');
     $pass = cfg('SMTP_PASS');
     if ($user === '' || $pass === '') throw new RuntimeException('SMTP credentials not configured');
 
-    $fp = @stream_socket_client("tcp://$host:$port", $en, $es, 10);
+    $fp = @stream_socket_client(($mode === 'ssl' ? 'ssl' : 'tcp') . "://$host:$port", $en, $es, 10);
     if (!$fp) throw new RuntimeException("SMTP connect failed: $es");
     stream_set_timeout($fp, 15);
 
