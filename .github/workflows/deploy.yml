@@ -53,5 +53,7 @@ jobs:
             **/.git*
             **/.git*/**
             .github/**
+            tools/**
+            gallery-src/**
             api/config.sample.php
             README*
