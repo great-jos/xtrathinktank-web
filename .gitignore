@@ -1,3 +1,4 @@
 api/config.php
 api/storage/
 gallery-src/
+__pycache__/
