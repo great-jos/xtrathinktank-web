@@ -23,7 +23,7 @@ jobs:
       - name: PHP syntax check
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq php-cli >/dev/null
-          php -l api/submit.php
+          find . -name '*.php' -not -path './.git/*' -print0 | xargs -0 -n1 php -l
 
       - name: Normalise remote folder (always ends with "/")
         id: dir
