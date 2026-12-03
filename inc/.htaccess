@@ -1,0 +1,2 @@
+# Partials are included by pages; never served directly
+Require all denied

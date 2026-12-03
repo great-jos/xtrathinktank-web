@@ -1,31 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Leadership | XtraThinkTank Solutions Limited</title>
-<!-- seo -->
-<meta name="description" content="Meet the leadership team behind XtraThinkTank Solutions Limited.">
-<link rel="canonical" href="https://xtrathinktank.com/leadership">
-<meta name="theme-color" content="#9B2D30">
-<link rel="icon" href="favicon.ico" sizes="32x32">
-<link rel="icon" type="image/png" href="assets/img/favicon-32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="XtraThinkTank Solutions Limited">
-<meta property="og:locale" content="en_NG">
-<meta property="og:title" content="Leadership | XtraThinkTank Solutions Limited">
-<meta property="og:description" content="Meet the leadership team behind XtraThinkTank Solutions Limited.">
-<meta property="og:url" content="https://xtrathinktank.com/leadership">
-<meta property="og:image" content="https://xtrathinktank.com/assets/img/og-image.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Leadership | XtraThinkTank Solutions Limited">
-<meta name="twitter:description" content="Meet the leadership team behind XtraThinkTank Solutions Limited.">
-<meta name="twitter:image" content="https://xtrathinktank.com/assets/img/og-image.jpg">
-<!-- /seo -->
-<link rel="stylesheet" href="assets/css/styles.css">
-<script src="assets/js/image-slot.js" defer></script>
-<script src="assets/js/style-hooks.js" defer></script>
+<?php
+$title = 'Leadership';
+$description = 'Meet the leadership team behind XtraThinkTank Solutions Limited.';
+$path = 'leadership';
+$active = 'leadership';
+$headExtra = '<script src="assets/js/image-slot.js" defer></script>';
+require __DIR__ . '/inc/head.php';
+?>
 <style>
   body { margin: 0; text-wrap: pretty; }
   a { color: var(--color-text); }
@@ -38,31 +18,7 @@
   }
 </style>
 </head>
-<body>
-<div style="background:var(--color-bg);color:var(--color-text);font-family:var(--font-body);overflow-x:clip">
-<a href="#main" style="position:absolute;left:-9999px;top:0;background:var(--color-accent);color:var(--color-bg);padding:12px 16px;z-index:100" style-focus="left:0">Skip to content</a>
-<nav class="nav" style="position:sticky;top:0;z-index:50;background:var(--color-bg);padding-left:clamp(24px,5vw,72px);padding-right:clamp(24px,5vw,72px);gap:32px">
-  <a class="nav-brand" href="/" style="margin-right:auto;display:flex;align-items:center;text-decoration:none"><img src="assets/img/brand-logo.png" alt="XtraThinkTank Solutions Limited" style="height:30px;width:auto;display:block"></a>
-  <div style="display:flex;align-items:center;gap:28px" data-xtt-navlinks>
-    <a href="/">Home</a>
-    <a href="about">About</a>
-    <a href="services">Services</a>
-    <a href="bss">BSS</a><a href="gallery">Gallery</a><a href="insights">Insights</a>
-    <a href="leadership" style="color:var(--color-accent-700);text-decoration:underline;text-underline-offset:6px">Leadership</a>
-    <a href="contact">Contact</a>
-  </div>
-  <a data-xtt-navcta class="btn btn-primary" href="contact" style="text-decoration:none;color:var(--color-bg)">Let's Talk →</a>
-  <button type="button" data-xtt-menubtn class="btn btn-secondary" aria-expanded="false" aria-controls="ip-menu" style="padding:10px 16px;font-size:14px">Menu</button>
-</nav>
-<div id="ip-menu" data-xtt-menu style="display:none;position:sticky;top:0;z-index:49;background:var(--color-bg);border-bottom:2px solid var(--color-divider)">
-  <a href="/" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">Home</a>
-  <a href="about" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">About</a>
-  <a href="services" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">Services</a>
-  <a href="bss" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">BSS</a><a href="gallery" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">Gallery</a><a href="insights" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">Insights</a>
-  <a href="leadership" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">Leadership</a>
-  <a href="contact" style="display:block;padding:18px clamp(24px,5vw,72px);font-family:var(--font-heading);font-weight:800;font-size:19px;color:inherit;text-decoration:none;border-top:2px solid var(--color-divider)" style-hover="color:var(--color-accent)">Contact</a>
-  <div style="padding:20px clamp(24px,5vw,72px) 24px;border-top:2px solid var(--color-divider)"><a class="btn btn-primary" href="contact" style="text-decoration:none;color:var(--color-bg);width:100%;justify-content:flex-start;padding:16px">Let's Talk →</a></div>
-</div>
+<?php require __DIR__ . '/inc/header.php'; ?>
 <main id="main">
 
   <section style="padding:clamp(48px,6vw,88px) clamp(24px,5vw,72px) clamp(40px,4vw,64px)">
@@ -126,49 +82,4 @@
   </section>
 
 </main>
-<footer style="border-top:2px solid var(--color-divider);padding:clamp(48px,5vw,80px) clamp(24px,5vw,72px) 32px">
-  <div style="max-width:1360px;margin:0 auto">
-    <div data-r="footer" style="display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2fr));gap:clamp(24px,4vw,64px)">
-      <div><span style="font-family:var(--font-heading);font-weight:800;font-size:19px;letter-spacing:-0.02em;display:flex;align-items:center;gap:12px;margin-bottom:16px"><img src="assets/img/brand-icon.png" alt="" style="width:26px;height:26px;display:block">XtraThinkTank Solutions Limited</span><p style="font-size:15.5px;line-height:1.6;margin:0;max-width:34ch;color:color-mix(in srgb, var(--color-text) 75%, transparent)">Practical business solutions for sustainable growth.</p></div>
-      <div><h3 style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;margin:0 0 16px;color:color-mix(in srgb, var(--color-text) 55%, transparent)">Explore</h3><div style="display:flex;flex-direction:column;gap:10px;font-size:15px"><a href="about" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">About</a><a href="services" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Services</a><a href="bss" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">BSS</a><a href="gallery" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Gallery</a><a href="insights" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Insights</a><a href="leadership" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Leadership</a><a href="contact" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Contact</a></div></div>
-      <div><h3 style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;margin:0 0 16px;color:color-mix(in srgb, var(--color-text) 55%, transparent)">Services</h3><div style="display:flex;flex-direction:column;gap:10px;font-size:15px"><a href="audit" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Audit &amp; Assurance</a><a href="tax" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Taxation &amp; Compliance</a><a href="advisory" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Business Advisory &amp; Consulting</a><a href="people" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">People &amp; Human Capital</a></div></div>
-      <div><h3 style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;margin:0 0 16px;color:color-mix(in srgb, var(--color-text) 55%, transparent)">Connect</h3><div style="display:flex;flex-direction:column;gap:10px;font-size:15px"><a href="tel:+2348145803637" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">+234 814 580 3637</a><a href="https://wa.me/2348145803637" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">WhatsApp</a><a href="mailto:xtrathinktanksolutionsltd@gmail.com" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Email us</a><span style="color:color-mix(in srgb, var(--color-text) 50%, transparent)">Social — coming soon</span></div></div>
-    </div>
-    <div style="border-top:2px solid var(--color-divider);margin-top:48px;padding-top:24px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;font-size:13px;color:color-mix(in srgb, var(--color-text) 65%, transparent)">
-      <span>© 2026 XtraThinkTank Solutions Ltd. Registered with the Corporate Affairs Commission, Nigeria.</span>
-      <span style="display:flex;gap:24px;flex-wrap:wrap"><a href="contact" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Privacy Policy</a><a href="contact" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Terms</a><a href="contact" style="color:inherit;text-decoration:none" style-hover="color:var(--color-accent-700)">Cookie Policy</a></span>
-    </div>
-  </div>
-</footer>
-<a data-xtt-stickycta href="contact" class="btn btn-primary" style="display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:60;padding:16px;font-size:16px;justify-content:flex-start;text-decoration:none;color:var(--color-bg);box-shadow:var(--shadow-lg)">Talk to Us →</a>
-</div>
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-  var narrow = function () { return window.innerWidth < 900; };
-  var cta = document.querySelector('[data-xtt-stickycta]');
-  var navlinks = document.querySelector('[data-xtt-navlinks]');
-  var navcta = document.querySelector('[data-xtt-navcta]');
-  var menuBtn = document.querySelector('[data-xtt-menubtn]');
-  var menu = document.querySelector('[data-xtt-menu]');
-  var setMenu = function (open) {
-    if (!menu || !menuBtn) return;
-    menu.style.display = open ? 'block' : 'none';
-    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    menuBtn.textContent = open ? 'Close' : 'Menu';
-  };
-  if (menuBtn) menuBtn.addEventListener('click', function () { setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'); });
-  if (menu) menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
-  var applyResponsive = function () {
-    var n = narrow();
-    if (cta) cta.style.display = n ? 'inline-flex' : 'none';
-    if (navlinks) navlinks.style.display = n ? 'none' : 'flex';
-    if (navcta) navcta.style.display = n ? 'none' : 'inline-flex';
-    if (menuBtn) menuBtn.style.display = n ? 'inline-flex' : 'none';
-    if (!n) setMenu(false);
-  };
-  applyResponsive();
-  window.addEventListener('resize', applyResponsive);
-});
-</script>
-</body>
-</html>
+<?php require __DIR__ . '/inc/footer.php'; ?>
