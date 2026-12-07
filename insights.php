@@ -82,6 +82,7 @@ require __DIR__ . '/inc/head.php';
     </div>
   </section>
 
+<?php /* Article slots hidden until there is content. To restore, delete this line and the closing line below.
   <section style="padding:0 clamp(24px,5vw,72px) clamp(56px,6vw,96px)">
     <div style="max-width:1360px;margin:0 auto">
       <div data-r="3col" data-slotgrid style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--color-divider);background:color-mix(in srgb, var(--color-text) 3%, transparent)">
@@ -94,6 +95,7 @@ require __DIR__ . '/inc/head.php';
       </div>
     </div>
   </section>
+*/ ?>
 
 </main>
 <?php require __DIR__ . '/inc/footer.php'; ?>
