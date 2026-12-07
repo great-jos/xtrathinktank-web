@@ -62,7 +62,7 @@ require __DIR__ . '/inc/head.php';
 
   <section style="padding:0 clamp(24px,5vw,72px) clamp(56px,6vw,96px)">
     <div style="max-width:1360px;margin:0 auto">
-      <h2 style="font-family:var(--font-heading);font-weight:800;font-size:clamp(28px,3.6vw,50px);line-height:1.06;letter-spacing:-0.024em;margin:0;margin-left:-0.05em;margin-bottom:36px">Core values.</h2>
+      <h2 style="font-family:var(--font-heading);font-weight:800;font-size:clamp(28px,3.6vw,50px);line-height:1.06;letter-spacing:-0.024em;margin:0;margin-left:-0.05em;color:var(--color-accent);margin-bottom:36px">Core values.</h2>
       <div data-r="3col" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--color-divider)">
         <div style="padding:32px 32px 36px 0;border-right:2px solid var(--color-divider)">
           <h3 style="font-family:var(--font-heading);font-weight:800;font-size:22px;letter-spacing:-0.01em;margin:0 0 12px">Customer First</h3><p style="font-size:15.5px;line-height:1.6;margin:0;color:color-mix(in srgb, var(--color-text) 78%, transparent)">Our clients, our priority.</p>
@@ -80,7 +80,7 @@ require __DIR__ . '/inc/head.php';
   <section style="padding:0 clamp(24px,5vw,72px) clamp(56px,6vw,96px)">
     <div style="max-width:1360px;margin:0 auto">
       <div data-r="split" style="display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:end;padding-bottom:36px">
-        <h2 style="font-family:var(--font-heading);font-weight:800;font-size:clamp(28px,3.6vw,50px);line-height:1.06;letter-spacing:-0.024em;margin:0;margin-left:-0.05em">Our objectives.</h2>
+        <h2 style="font-family:var(--font-heading);font-weight:800;font-size:clamp(28px,3.6vw,50px);line-height:1.06;letter-spacing:-0.024em;margin:0;margin-left:-0.05em;color:var(--color-accent)">Our objectives.</h2>
         <p style="font-size:16px;line-height:1.65;margin:0;color:color-mix(in srgb, var(--color-text) 75%, transparent)">Nine areas of focus that shape how we work with a business.</p>
       </div>
       <div style="border-top:2px solid var(--color-divider)">
